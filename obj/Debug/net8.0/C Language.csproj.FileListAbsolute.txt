@@ -1,0 +1,14 @@
+C:\Users\mithr\OneDrive\Desktop\C Language\bin\Debug\net8.0\C Language.exe
+C:\Users\mithr\OneDrive\Desktop\C Language\bin\Debug\net8.0\C Language.deps.json
+C:\Users\mithr\OneDrive\Desktop\C Language\bin\Debug\net8.0\C Language.runtimeconfig.json
+C:\Users\mithr\OneDrive\Desktop\C Language\bin\Debug\net8.0\C Language.dll
+C:\Users\mithr\OneDrive\Desktop\C Language\bin\Debug\net8.0\C Language.pdb
+C:\Users\mithr\OneDrive\Desktop\C Language\obj\Debug\net8.0\C Language.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mithr\OneDrive\Desktop\C Language\obj\Debug\net8.0\C Language.AssemblyInfoInputs.cache
+C:\Users\mithr\OneDrive\Desktop\C Language\obj\Debug\net8.0\C Language.AssemblyInfo.cs
+C:\Users\mithr\OneDrive\Desktop\C Language\obj\Debug\net8.0\C Language.csproj.CoreCompileInputs.cache
+C:\Users\mithr\OneDrive\Desktop\C Language\obj\Debug\net8.0\C Language.dll
+C:\Users\mithr\OneDrive\Desktop\C Language\obj\Debug\net8.0\refint\C Language.dll
+C:\Users\mithr\OneDrive\Desktop\C Language\obj\Debug\net8.0\C Language.pdb
+C:\Users\mithr\OneDrive\Desktop\C Language\obj\Debug\net8.0\C Language.genruntimeconfig.cache
+C:\Users\mithr\OneDrive\Desktop\C Language\obj\Debug\net8.0\ref\C Language.dll
